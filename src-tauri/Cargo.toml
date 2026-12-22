@@ -28,7 +28,7 @@ arboard = "3"
 scraper = "0.27"
 sha2 = "0.11"
 semver = "1"
-zip = { version = "=8.6.0", default-features = false, features = ["deflate"] }
+zip = { version = "=9.0.5", default-features = false, features = ["deflate"] }
 ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "load-dynamic", "api-24"] }
 [target.'cfg(windows)'.dependencies]
 libloading = "0.9"
